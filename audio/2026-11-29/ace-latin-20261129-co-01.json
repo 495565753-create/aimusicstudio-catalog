@@ -1,0 +1,12 @@
+{
+  "title": "La Canción de la Montaña",
+  "model": "ACE-Step 1.5 / acestep-v15-turbo",
+  "generator": "本机音乐工坊",
+  "generatedAt": "2026-11-29T04:28:04Z",
+  "sha256": "3d34c686179810a5926d5463d0f8ff315d124815782324f4496c0d2fc9387e00",
+  "taskType": "text2music",
+  "sourceComposition": null,
+  "sourceScoreURL": null,
+  "sourceLicenseURL": null,
+  "sourceAudioType": null
+}
