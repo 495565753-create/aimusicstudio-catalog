@@ -1,0 +1,12 @@
+{
+  "title": "把光留住 · 11-29",
+  "model": "ACE-Step 1.5 / acestep-v15-turbo",
+  "generator": "本机音乐工坊",
+  "generatedAt": "2026-11-29T04:18:13Z",
+  "sha256": "5059e2616052eaa52502e240e884382b0d87418bfb42d0e7863b37fd9cc2e069",
+  "taskType": "text2music",
+  "sourceComposition": null,
+  "sourceScoreURL": null,
+  "sourceLicenseURL": null,
+  "sourceAudioType": null
+}
