@@ -1,0 +1,12 @@
+{
+  "title": "Aprender a Quedarse",
+  "model": "ACE-Step 1.5 / acestep-v15-turbo",
+  "generator": "本机音乐工坊",
+  "generatedAt": "2026-11-29T04:30:04Z",
+  "sha256": "685d552e6b4a88073eb34eb97bccf647ce8d177c7962cda2b6f59e6787e5fef8",
+  "taskType": "text2music",
+  "sourceComposition": null,
+  "sourceScoreURL": null,
+  "sourceLicenseURL": null,
+  "sourceAudioType": null
+}
