@@ -1,0 +1,12 @@
+{
+  "title": "Lo que Dejamos Encendido",
+  "model": "ACE-Step 1.5 / acestep-v15-turbo",
+  "generator": "本机音乐工坊",
+  "generatedAt": "2026-12-01T13:13:25Z",
+  "sha256": "e0e3712ae3f9068f34cdae6805bba0f1a2ba8c8ac12a9c9a6fed0ab1f8c3c17f",
+  "taskType": "text2music",
+  "sourceComposition": null,
+  "sourceScoreURL": null,
+  "sourceLicenseURL": null,
+  "sourceAudioType": null
+}
