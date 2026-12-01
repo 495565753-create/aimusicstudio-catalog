@@ -1,0 +1,12 @@
+{
+  "title": "El Oficio de la Espera",
+  "model": "ACE-Step 1.5 / acestep-v15-turbo",
+  "generator": "本机音乐工坊",
+  "generatedAt": "2026-12-01T13:15:09Z",
+  "sha256": "d796498d73ab1cef78d261cf8b5b4773e4db94577bf054a2103c9f7dbe4054b2",
+  "taskType": "text2music",
+  "sourceComposition": null,
+  "sourceScoreURL": null,
+  "sourceLicenseURL": null,
+  "sourceAudioType": null
+}
