@@ -1,0 +1,12 @@
+{
+  "title": "El Puente de las Voces",
+  "model": "ACE-Step 1.5 / acestep-v15-turbo",
+  "generator": "本机音乐工坊",
+  "generatedAt": "2026-12-01T13:11:02Z",
+  "sha256": "3d24fb2970147a7e6a447e86a7f22e3efe0c356b2d9a3d7921bc4a4d0a9e22ea",
+  "taskType": "text2music",
+  "sourceComposition": null,
+  "sourceScoreURL": null,
+  "sourceLicenseURL": null,
+  "sourceAudioType": null
+}
