@@ -1,7 +1,30 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-29T04:31:53Z",
+  "generatedAt": "2026-12-01T13:05:17Z",
   "songs": [
+    {
+      "id": "ace-2026-12-01-1",
+      "title": "城市的回声 · 12-01",
+      "artist": "我的 ACE-Step AI 创作",
+      "audioURL": "https://raw.githubusercontent.com/495565753-create/aimusicstudio-catalog/main/audio/2026-12-01/ace-2026-12-01-1.mp3",
+      "backupAudioURL": "https://cdn.jsdelivr.net/gh/495565753-create/aimusicstudio-catalog@main/audio/2026-12-01/ace-2026-12-01-1.mp3",
+      "alternateAudioURLs": [
+        "https://gcore.jsdelivr.net/gh/495565753-create/aimusicstudio-catalog@main/audio/2026-12-01/ace-2026-12-01-1.mp3"
+      ],
+      "artworkURL": "https://raw.githubusercontent.com/495565753-create/aimusicstudio-catalog/main/artwork/songs/f17c0949641b4f671d06.jpg?v=3a635f4dbd",
+      "sourceURL": "https://github.com/495565753-create/aimusicstudio-catalog/blob/main/audio/2026-12-01/ace-2026-12-01-1.mp3",
+      "aiEvidenceURL": "https://github.com/495565753-create/aimusicstudio-catalog/blob/main/audio/2026-12-01/ace-2026-12-01-1.json",
+      "lyrics": "[Intro]\n\n[Verse 1]\n\n我在这座城市 遇见你\n那天的街边的灯 特别好看\n你回头看了我一眼\n从那天起 我就记住了你\n\n[Pre-Chorus]\n\n我没有什么 浪漫的话\n我只是想 让你知道\n\n[Chorus]\n\n你 你看看我\n有你在的地方 就是我的家\n你 你靠近一点\n我会一直 站在你旁边\n\n[Verse 2]\n\n你睡觉 总是抢我的被子\n我假装生气 其实很开心\n你记得我 所有的习惯\n连我什么时候会饿 你都知道\n\n[Pre-Chorus]\n\n我不敢保证 天天开心\n但我保证 天天都在\n\n[Chorus]\n\n只要你在\n什么天气 我都觉得好\n只要你笑\n什么辛苦 我都愿意扛\n\n[Outro]\n\n（我一直在）\n",
+      "rights": "原创歌词 · 本机 ACE-Step AI 生成",
+      "popularity": "每日新歌",
+      "category": "每日新歌",
+      "style": "电子",
+      "vocalType": "男声",
+      "durationSeconds": 90.0,
+      "publishedAt": "2026-12-01T13:05:17Z",
+      "artworkCredit": "NASA Earth Observatory · Wikimedia Commons · Public domain；灵感音乐剪裁及排版",
+      "artworkSourceURL": "https://commons.wikimedia.org/wiki/File:City_Lights_of_the_United_States_2012.jpg"
+    },
     {
       "id": "ace-latin-20261129-mx-01",
       "title": "Semillas en la Banqueta",
@@ -16798,6 +16821,7 @@
       "kind": "album",
       "artworkIndex": 2,
       "songIDs": [
+        "ace-2026-12-01-1",
         "ace-2026-11-29-2",
         "ace-2026-11-29-1",
         "ace-2026-11-28-2",
@@ -17958,6 +17982,7 @@
       "kind": "playlist",
       "artworkIndex": 0,
       "songIDs": [
+        "ace-2026-12-01-1",
         "ace-2026-11-29-2",
         "ace-2026-11-29-1",
         "ace-2026-11-28-2",
@@ -18016,8 +18041,7 @@
         "ace-2026-10-28-2",
         "ace-2026-10-28-1",
         "ace-stories-20261027-zh05",
-        "ace-stories-20261027-zh04",
-        "ace-stories-20261027-zh03"
+        "ace-stories-20261027-zh04"
       ],
       "artworkURL": "https://raw.githubusercontent.com/495565753-create/aimusicstudio-catalog/main/artwork/albums/a8e0e458947361fe4740.jpg?v=6ec3a003d1",
       "artworkCredit": "NASA Earth Observatory · Wikimedia Commons · Public domain；灵感音乐剪裁及排版",
@@ -18030,6 +18054,7 @@
       "kind": "playlist",
       "artworkIndex": 1,
       "songIDs": [
+        "ace-2026-12-01-1",
         "ace-latin-20261129-mx-01",
         "ace-latin-20261129-la-01",
         "ace-latin-20261129-co-01",
@@ -18068,8 +18093,7 @@
         "ace-latin-20261122-mx-01",
         "ace-latin-20261122-la-01",
         "ace-latin-20261122-co-01",
-        "ace-2026-11-22-2",
-        "ace-2026-11-22-1"
+        "ace-2026-11-22-2"
       ],
       "artworkURL": "https://raw.githubusercontent.com/495565753-create/aimusicstudio-catalog/main/artwork/albums/00c221117344146cde57.jpg?v=144744d4d4",
       "artworkCredit": "NASA Earth Observatory · Wikimedia Commons · Public domain；灵感音乐剪裁及排版",
