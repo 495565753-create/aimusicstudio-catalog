@@ -1,0 +1,12 @@
+{
+  "title": "El Nombre del Viento",
+  "model": "ACE-Step 1.5 / acestep-v15-turbo",
+  "generator": "本机音乐工坊",
+  "generatedAt": "2026-12-02T00:05:29Z",
+  "sha256": "fa135edda190cb2aa0c63c74b98d9b3866130ffb6e0d23c846fd311a8beef4ce",
+  "taskType": "text2music",
+  "sourceComposition": null,
+  "sourceScoreURL": null,
+  "sourceLicenseURL": null,
+  "sourceAudioType": null
+}
