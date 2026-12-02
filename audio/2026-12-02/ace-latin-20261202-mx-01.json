@@ -1,0 +1,12 @@
+{
+  "title": "La Luz de la Cocina",
+  "model": "ACE-Step 1.5 / acestep-v15-turbo",
+  "generator": "本机音乐工坊",
+  "generatedAt": "2026-12-02T00:08:19Z",
+  "sha256": "7d3d8b3946e2379fb93d1f542b48c526dce99995095ae871baf56b36c0b9b043",
+  "taskType": "text2music",
+  "sourceComposition": null,
+  "sourceScoreURL": null,
+  "sourceLicenseURL": null,
+  "sourceAudioType": null
+}
