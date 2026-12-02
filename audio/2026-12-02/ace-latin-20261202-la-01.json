@@ -1,0 +1,12 @@
+{
+  "title": "La Forma de Volver",
+  "model": "ACE-Step 1.5 / acestep-v15-turbo",
+  "generator": "本机音乐工坊",
+  "generatedAt": "2026-12-02T00:06:54Z",
+  "sha256": "0eb5102b536b173bb96e76880fbcae3881e3b593cd45707d2853345a66cc4e4b",
+  "taskType": "text2music",
+  "sourceComposition": null,
+  "sourceScoreURL": null,
+  "sourceLicenseURL": null,
+  "sourceAudioType": null
+}
