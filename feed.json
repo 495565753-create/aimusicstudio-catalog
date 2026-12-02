@@ -1,7 +1,30 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-01T13:15:09Z",
+  "generatedAt": "2026-12-02T00:00:44Z",
   "songs": [
+    {
+      "id": "ace-2026-12-02-1",
+      "title": "窗边的早晨 · 12-02",
+      "artist": "我的 ACE-Step AI 创作",
+      "audioURL": "https://raw.githubusercontent.com/495565753-create/aimusicstudio-catalog/main/audio/2026-12-02/ace-2026-12-02-1.mp3",
+      "backupAudioURL": "https://cdn.jsdelivr.net/gh/495565753-create/aimusicstudio-catalog@main/audio/2026-12-02/ace-2026-12-02-1.mp3",
+      "alternateAudioURLs": [
+        "https://gcore.jsdelivr.net/gh/495565753-create/aimusicstudio-catalog@main/audio/2026-12-02/ace-2026-12-02-1.mp3"
+      ],
+      "artworkURL": "https://raw.githubusercontent.com/495565753-create/aimusicstudio-catalog/main/artwork/songs/bced05aa60e4711344d4.jpg?v=06b57af718",
+      "sourceURL": "https://github.com/495565753-create/aimusicstudio-catalog/blob/main/audio/2026-12-02/ace-2026-12-02-1.mp3",
+      "aiEvidenceURL": "https://github.com/495565753-create/aimusicstudio-catalog/blob/main/audio/2026-12-02/ace-2026-12-02-1.json",
+      "lyrics": "[Intro]\n\n[Verse 1]\n\n这座城市最近 天气变凉了\n你要记得 多穿一件衣服\n我不太会讲话 你是知道的\n但我说过的话 一定做到\n\n[Pre-Chorus]\n\n日子过得 不快也不慢\n我只希望 你别走得太快\n\n[Chorus]\n\n你 我想跟你说\n这一辈子 我只想对你好\n你 你听我说完\n不管多远 我都会等着你\n\n[Verse 2]\n\n周末的早上 你不爱起床\n我买了早点 放在桌子上\n你眯着眼睛 问我几点了\n我说你快吃 凉了不好吃\n\n[Pre-Chorus]\n\n我不会讲 太好听的话\n我只会做 让你放心的事\n\n[Chorus]\n\n你 我想跟你说\n这一辈子 我只想对你好\n你 你听我说完\n不管多远 我都会等着你\n\n[Outro]\n\n（我一直在）\n",
+      "rights": "原创歌词 · 本机 ACE-Step AI 生成",
+      "popularity": "每日新歌",
+      "category": "每日新歌",
+      "style": "流行",
+      "vocalType": "女声",
+      "durationSeconds": 90.0,
+      "publishedAt": "2026-12-02T00:00:44Z",
+      "artworkCredit": "NASA Earth Observatory · Wikimedia Commons · Public domain；灵感音乐剪裁及排版",
+      "artworkSourceURL": "https://commons.wikimedia.org/wiki/File:City_Lights_of_the_United_States_2012.jpg"
+    },
     {
       "id": "ace-latin-20261201-mx-01",
       "title": "El Oficio de la Espera",
@@ -16919,6 +16942,7 @@
       "kind": "album",
       "artworkIndex": 2,
       "songIDs": [
+        "ace-2026-12-02-1",
         "ace-2026-12-01-2",
         "ace-2026-12-01-1",
         "ace-2026-11-29-2",
@@ -18081,6 +18105,7 @@
       "kind": "playlist",
       "artworkIndex": 0,
       "songIDs": [
+        "ace-2026-12-02-1",
         "ace-2026-12-01-2",
         "ace-2026-12-01-1",
         "ace-2026-11-29-2",
@@ -18139,8 +18164,7 @@
         "ace-2026-10-29-2",
         "ace-2026-10-29-1",
         "ace-2026-10-28-2",
-        "ace-2026-10-28-1",
-        "ace-stories-20261027-zh05"
+        "ace-2026-10-28-1"
       ],
       "artworkURL": "https://raw.githubusercontent.com/495565753-create/aimusicstudio-catalog/main/artwork/albums/a8e0e458947361fe4740.jpg?v=6ec3a003d1",
       "artworkCredit": "NASA Earth Observatory · Wikimedia Commons · Public domain；灵感音乐剪裁及排版",
@@ -18153,6 +18177,7 @@
       "kind": "playlist",
       "artworkIndex": 1,
       "songIDs": [
+        "ace-2026-12-02-1",
         "ace-latin-20261201-mx-01",
         "ace-latin-20261201-la-01",
         "ace-latin-20261201-co-01",
@@ -18191,8 +18216,7 @@
         "ace-latin-20261123-mx-01",
         "ace-latin-20261123-la-01",
         "ace-latin-20261123-co-01",
-        "ace-2026-11-23-2",
-        "ace-2026-11-23-1"
+        "ace-2026-11-23-2"
       ],
       "artworkURL": "https://raw.githubusercontent.com/495565753-create/aimusicstudio-catalog/main/artwork/albums/00c221117344146cde57.jpg?v=144744d4d4",
       "artworkCredit": "NASA Earth Observatory · Wikimedia Commons · Public domain；灵感音乐剪裁及排版",
