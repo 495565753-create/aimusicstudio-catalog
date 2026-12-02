@@ -1,0 +1,12 @@
+{
+  "title": "海边的灯 · 12-02",
+  "model": "ACE-Step 1.5 / acestep-v15-turbo",
+  "generator": "本机音乐工坊",
+  "generatedAt": "2026-12-02T00:02:24Z",
+  "sha256": "25856eff7550c7a219c49b188b9f014f9ef67f95dd00283f1d9716be07ece54d",
+  "taskType": "text2music",
+  "sourceComposition": null,
+  "sourceScoreURL": null,
+  "sourceLicenseURL": null,
+  "sourceAudioType": null
+}
