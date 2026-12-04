@@ -1,0 +1,12 @@
+{
+  "title": "La Paciencia de la Luz",
+  "model": "ACE-Step 1.5 / acestep-v15-turbo",
+  "generator": "本机音乐工坊",
+  "generatedAt": "2026-12-04T00:17:53Z",
+  "sha256": "c90e8564b3d92f21b416eeb3b02180343874bcc0971f78d89c493f47089e450b",
+  "taskType": "text2music",
+  "sourceComposition": null,
+  "sourceScoreURL": null,
+  "sourceLicenseURL": null,
+  "sourceAudioType": null
+}
