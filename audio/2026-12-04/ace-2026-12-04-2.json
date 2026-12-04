@@ -1,0 +1,12 @@
+{
+  "title": "下一站春天 · 12-04",
+  "model": "ACE-Step 1.5 / acestep-v15-turbo",
+  "generator": "本机音乐工坊",
+  "generatedAt": "2026-12-04T00:12:45Z",
+  "sha256": "5046f05163e70a82b47694962fa2bc28d1e15889de2de0b77f46225d276d2f5b",
+  "taskType": "text2music",
+  "sourceComposition": null,
+  "sourceScoreURL": null,
+  "sourceLicenseURL": null,
+  "sourceAudioType": null
+}
