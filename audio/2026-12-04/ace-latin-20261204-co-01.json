@@ -1,0 +1,12 @@
+{
+  "title": "La Plaza sin Fronteras",
+  "model": "ACE-Step 1.5 / acestep-v15-turbo",
+  "generator": "本机音乐工坊",
+  "generatedAt": "2026-12-04T00:15:53Z",
+  "sha256": "49292c5931719beabba57fd442e4f6402d42738376650c4e5edb22842902aeb3",
+  "taskType": "text2music",
+  "sourceComposition": null,
+  "sourceScoreURL": null,
+  "sourceLicenseURL": null,
+  "sourceAudioType": null
+}
