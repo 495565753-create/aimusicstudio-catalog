@@ -1,0 +1,12 @@
+{
+  "title": "La Costumbre de Cuidar",
+  "model": "ACE-Step 1.5 / acestep-v15-turbo",
+  "generator": "本机音乐工坊",
+  "generatedAt": "2026-12-04T00:20:05Z",
+  "sha256": "5dd10baa72b26ac0b71615f6194ee249824296ad2dc022981cd15cb40b0ebd89",
+  "taskType": "text2music",
+  "sourceComposition": null,
+  "sourceScoreURL": null,
+  "sourceLicenseURL": null,
+  "sourceAudioType": null
+}
