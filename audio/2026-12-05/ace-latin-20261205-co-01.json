@@ -1,0 +1,12 @@
+{
+  "title": "La Memoria del Río",
+  "model": "ACE-Step 1.5 / acestep-v15-turbo",
+  "generator": "本机音乐工坊",
+  "generatedAt": "2026-12-05T00:07:21Z",
+  "sha256": "7ff47a60478f85881311d23ce134b91bde23a126f2bccfb843ad241f2b65bc8d",
+  "taskType": "text2music",
+  "sourceComposition": null,
+  "sourceScoreURL": null,
+  "sourceLicenseURL": null,
+  "sourceAudioType": null
+}
