@@ -1,0 +1,12 @@
+{
+  "title": "雨后的街道 · 12-05",
+  "model": "ACE-Step 1.5 / acestep-v15-turbo",
+  "generator": "本机音乐工坊",
+  "generatedAt": "2026-12-05T00:02:49Z",
+  "sha256": "fad9fbbe74fb3501a10ac6148c069b003e14ad6eb9aef7f98b8f296ce6b9e843",
+  "taskType": "text2music",
+  "sourceComposition": null,
+  "sourceScoreURL": null,
+  "sourceLicenseURL": null,
+  "sourceAudioType": null
+}
