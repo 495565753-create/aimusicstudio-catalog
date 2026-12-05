@@ -1,0 +1,12 @@
+{
+  "title": "El Patio de las Preguntas",
+  "model": "ACE-Step 1.5 / acestep-v15-turbo",
+  "generator": "本机音乐工坊",
+  "generatedAt": "2026-12-05T00:10:15Z",
+  "sha256": "36e4b8862c0a21829eb3879a44df4da080d1e0cfda9ed6f5579f497bcd4b10ca",
+  "taskType": "text2music",
+  "sourceComposition": null,
+  "sourceScoreURL": null,
+  "sourceLicenseURL": null,
+  "sourceAudioType": null
+}
