@@ -1,0 +1,12 @@
+{
+  "title": "El Valor de lo Sencillo",
+  "model": "ACE-Step 1.5 / acestep-v15-turbo",
+  "generator": "本机音乐工坊",
+  "generatedAt": "2026-12-05T00:08:45Z",
+  "sha256": "dbf6ee79cf24298ad2b941a240e4b31f449f762142fc7d1fce23bf4e2a5353b7",
+  "taskType": "text2music",
+  "sourceComposition": null,
+  "sourceScoreURL": null,
+  "sourceLicenseURL": null,
+  "sourceAudioType": null
+}

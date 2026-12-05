@@ -1,7 +1,31 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-05T00:07:21Z",
+  "generatedAt": "2026-12-05T00:08:46Z",
   "songs": [
+    {
+      "id": "ace-latin-20261205-la-01",
+      "title": "El Valor de lo Sencillo",
+      "artist": "灵感音乐 · ACE-Step AI",
+      "audioURL": "https://raw.githubusercontent.com/495565753-create/aimusicstudio-catalog/main/audio/2026-12-05/ace-latin-20261205-la-01.mp3",
+      "backupAudioURL": "https://cdn.jsdelivr.net/gh/495565753-create/aimusicstudio-catalog@main/audio/2026-12-05/ace-latin-20261205-la-01.mp3",
+      "alternateAudioURLs": [
+        "https://gcore.jsdelivr.net/gh/495565753-create/aimusicstudio-catalog@main/audio/2026-12-05/ace-latin-20261205-la-01.mp3"
+      ],
+      "artworkURL": "https://raw.githubusercontent.com/495565753-create/aimusicstudio-catalog/main/artwork/songs/2b86d483edbfe458a3d7.jpg?v=0c1b354242",
+      "sourceURL": "https://github.com/495565753-create/aimusicstudio-catalog/blob/main/audio/2026-12-05/ace-latin-20261205-la-01.mp3",
+      "aiEvidenceURL": "https://github.com/495565753-create/aimusicstudio-catalog/blob/main/audio/2026-12-05/ace-latin-20261205-la-01.json",
+      "lyrics": "[Verse 1]\nHoy el día no ofrecía nada nuevo que contar:\nun café junto a la puerta, dos ventanas por limpiar.\nPero alguien dijo mi nombre con paciencia y con calor,\ny ese gesto, tan sencillo, cambió el peso alrededor.\n\n[Pre-Chorus]\nNo todo llega de lejos;\na veces está aquí.\n\n[Chorus]\nEn lo sencillo vive\nlo que nos hace bien:\nuna silla que se acerca,\nun “te escucho” sin porqué.\nNo hay que ganar la vida\npara poderla comprender;\nsi cuidamos lo pequeño,\nlo pequeño nos sostiene también.\n\n[Verse 2]\nVi a una niña dar su turno a un anciano en el andén,\nél le habló de una ciudad que ya no existe en el papel.\nElla abrió mucho los ojos, él volvió a sonreír;\npor un instante el tiempo tuvo espacio para unir.\n\n[Pre-Chorus]\nNo todo llega de lejos;\na veces está aquí.\n\n[Chorus]\nEn lo sencillo vive\nlo que nos hace bien:\nuna silla que se acerca,\nun “te escucho” sin porqué.\nNo hay que ganar la vida\npara poderla comprender;\nsi cuidamos lo pequeño,\nlo pequeño nos sostiene también.\n\n[Outro]\nUna silla, una palabra;\ny el mundo cabe otra vez.",
+      "rights": "原创西班牙语歌词 · 本机 ACE-Step AI 生成",
+      "popularity": "新专辑 · AI 原创",
+      "category": "拉丁",
+      "style": "拉丁流行抒情",
+      "vocalType": "女声",
+      "durationSeconds": 90.0,
+      "publishedAt": "2026-12-05T00:08:46Z",
+      "artworkCredit": "Dave Gonzalez Formerly Mr G Photoimaging · Wikimedia Commons · CC BY 3.0；灵感音乐剪裁及排版",
+      "artworkSourceURL": "https://commons.wikimedia.org/wiki/File:A_Colorful_Side_Street_View_Cartagena_Postcards_(168852045).jpeg",
+      "artworkLicenseURL": "https://creativecommons.org/licenses/by/3.0"
+    },
     {
       "id": "ace-latin-20261205-co-01",
       "title": "La Memoria del Río",
@@ -16983,7 +17007,7 @@
     {
       "id": "album-latin-la-20261027",
       "title": "拉丁热浪",
-      "subtitle": "36 首 · 本机 AI 原创",
+      "subtitle": "37 首 · 本机 AI 原创",
       "kind": "album",
       "artworkIndex": 9,
       "songIDs": [
@@ -17022,7 +17046,8 @@
         "ace-latin-20261129-la-01",
         "ace-latin-20261201-la-01",
         "ace-latin-20261202-la-01",
-        "ace-latin-20261204-la-01"
+        "ace-latin-20261204-la-01",
+        "ace-latin-20261205-la-01"
       ],
       "artworkURL": "https://raw.githubusercontent.com/495565753-create/aimusicstudio-catalog/main/artwork/albums/b99c46088b421bf17077.jpg?v=48a504dd39",
       "artworkCredit": "Dave Gonzalez Formerly Mr G Photoimaging · Wikimedia Commons · CC BY 3.0；灵感音乐剪裁及排版",
@@ -18472,6 +18497,7 @@
       "kind": "playlist",
       "artworkIndex": 1,
       "songIDs": [
+        "ace-latin-20261205-la-01",
         "ace-latin-20261205-co-01",
         "ace-2026-12-05-2",
         "ace-2026-12-05-1",
@@ -18510,8 +18536,7 @@
         "ace-latin-20261126-co-01",
         "ace-2026-11-26-2",
         "ace-2026-11-26-1",
-        "ace-latin-20261125-mx-01",
-        "ace-latin-20261125-la-01"
+        "ace-latin-20261125-mx-01"
       ],
       "artworkURL": "https://raw.githubusercontent.com/495565753-create/aimusicstudio-catalog/main/artwork/albums/00c221117344146cde57.jpg?v=144744d4d4",
       "artworkCredit": "NASA Earth Observatory · Wikimedia Commons · Public domain；灵感音乐剪裁及排版",
