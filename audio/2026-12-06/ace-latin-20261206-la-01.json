@@ -1,0 +1,12 @@
+{
+  "title": "Lo que el Silencio Sostiene",
+  "model": "ACE-Step 1.5 / acestep-v15-turbo",
+  "generator": "本机音乐工坊",
+  "generatedAt": "2026-12-06T00:09:44Z",
+  "sha256": "e6766172ea1fe50f9d9498241c3859928b864344852772e11372d26b188805ca",
+  "taskType": "text2music",
+  "sourceComposition": null,
+  "sourceScoreURL": null,
+  "sourceLicenseURL": null,
+  "sourceAudioType": null
+}
