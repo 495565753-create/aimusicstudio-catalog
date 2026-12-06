@@ -1,0 +1,12 @@
+{
+  "title": "El Oficio de Escuchar",
+  "model": "ACE-Step 1.5 / acestep-v15-turbo",
+  "generator": "本机音乐工坊",
+  "generatedAt": "2026-12-06T00:08:15Z",
+  "sha256": "61456e8fe451e1b9ca87761276a4c9de600c7c91fa246efd7c0c0efce74c7e55",
+  "taskType": "text2music",
+  "sourceComposition": null,
+  "sourceScoreURL": null,
+  "sourceLicenseURL": null,
+  "sourceAudioType": null
+}
