@@ -1,7 +1,31 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-06T00:09:44Z",
+  "generatedAt": "2026-12-06T00:11:10Z",
   "songs": [
+    {
+      "id": "ace-latin-20261206-mx-01",
+      "title": "La Voz del Barro",
+      "artist": "灵感音乐 · ACE-Step AI",
+      "audioURL": "https://raw.githubusercontent.com/495565753-create/aimusicstudio-catalog/main/audio/2026-12-06/ace-latin-20261206-mx-01.mp3",
+      "backupAudioURL": "https://cdn.jsdelivr.net/gh/495565753-create/aimusicstudio-catalog@main/audio/2026-12-06/ace-latin-20261206-mx-01.mp3",
+      "alternateAudioURLs": [
+        "https://gcore.jsdelivr.net/gh/495565753-create/aimusicstudio-catalog@main/audio/2026-12-06/ace-latin-20261206-mx-01.mp3"
+      ],
+      "artworkURL": "https://raw.githubusercontent.com/495565753-create/aimusicstudio-catalog/main/artwork/songs/997364b2442cc5f3882e.jpg?v=9852f2d798",
+      "sourceURL": "https://github.com/495565753-create/aimusicstudio-catalog/blob/main/audio/2026-12-06/ace-latin-20261206-mx-01.mp3",
+      "aiEvidenceURL": "https://github.com/495565753-create/aimusicstudio-catalog/blob/main/audio/2026-12-06/ace-latin-20261206-mx-01.json",
+      "lyrics": "[Verse 1]\nMi abuela hacía vasijas con la tierra del solar,\nno copiaba dos iguales, las dejaba respirar.\n“Cada grieta cuenta algo que no debes esconder;\nla belleza no es ser liso, es poder permanecer”.\n\n[Chorus]\nBarro, guarda la voz\nde las manos que te dieron forma y calor.\nAunque el borde se quiebre al secar,\nuna historia no se deja borrar.\nBarro, vuelve a la luz;\nlo que nace de la tierra lleva su raíz.\n\n[Verse 2]\nYo también guardé mis fallas bajo un manto de color,\nhasta que una amiga un día las miró sin temor.\nNo trató de repararme ni pidió explicación;\nme hizo sitio en la mesa y cambió mi canción.\n\n[Chorus]\nBarro, guarda la voz\nde las manos que te dieron forma y calor.\nAunque el borde se quiebre al secar,\nuna historia no se deja borrar.\nBarro, vuelve a la luz;\nlo que nace de la tierra lleva su raíz.\n\n[Bridge]\nLo que el tiempo marca\nno siempre es cicatriz;\na veces es la huella\nde haber elegido seguir.\n\n[Outro]\nLa vasija quedó abierta;\npor su borde entró el sol.",
+      "rights": "原创西班牙语歌词 · 本机 ACE-Step AI 生成",
+      "popularity": "新专辑 · AI 原创",
+      "category": "墨西哥",
+      "style": "墨西哥民谣",
+      "vocalType": "女声",
+      "durationSeconds": 90.0,
+      "publishedAt": "2026-12-06T00:11:09Z",
+      "artworkCredit": "amanderson2 · Wikimedia Commons · CC BY 2.0；灵感音乐剪裁及排版",
+      "artworkSourceURL": "https://commons.wikimedia.org/wiki/File:Row_of_colorful_buildings_and_motorbike_Campeche_Mexico_2018.jpg",
+      "artworkLicenseURL": "https://creativecommons.org/licenses/by/2.0"
+    },
     {
       "id": "ace-latin-20261206-la-01",
       "title": "Lo que el Silencio Sostiene",
@@ -17076,7 +17100,7 @@
     {
       "id": "album-latin-mx-20261027",
       "title": "墨西哥之声",
-      "subtitle": "37 首 · 本机 AI 原创",
+      "subtitle": "38 首 · 本机 AI 原创",
       "kind": "album",
       "artworkIndex": 2,
       "songIDs": [
@@ -17116,7 +17140,8 @@
         "ace-latin-20261201-mx-01",
         "ace-latin-20261202-mx-01",
         "ace-latin-20261204-mx-01",
-        "ace-latin-20261205-mx-01"
+        "ace-latin-20261205-mx-01",
+        "ace-latin-20261206-mx-01"
       ],
       "artworkURL": "https://raw.githubusercontent.com/495565753-create/aimusicstudio-catalog/main/artwork/albums/a623d4c4e17d8c24ad18.jpg?v=78c96f5b84",
       "artworkCredit": "amanderson2 · Wikimedia Commons · CC BY 2.0；灵感音乐剪裁及排版",
@@ -18620,6 +18645,7 @@
       "kind": "playlist",
       "artworkIndex": 1,
       "songIDs": [
+        "ace-latin-20261206-mx-01",
         "ace-latin-20261206-la-01",
         "ace-latin-20261206-co-01",
         "ace-2026-12-06-2",
@@ -18658,8 +18684,7 @@
         "ace-latin-20261127-la-01",
         "ace-latin-20261127-co-01",
         "ace-2026-11-27-2",
-        "ace-2026-11-27-1",
-        "ace-latin-20261126-mx-01"
+        "ace-2026-11-27-1"
       ],
       "artworkURL": "https://raw.githubusercontent.com/495565753-create/aimusicstudio-catalog/main/artwork/albums/00c221117344146cde57.jpg?v=144744d4d4",
       "artworkCredit": "NASA Earth Observatory · Wikimedia Commons · Public domain；灵感音乐剪裁及排版",

@@ -1,0 +1,12 @@
+{
+  "title": "La Voz del Barro",
+  "model": "ACE-Step 1.5 / acestep-v15-turbo",
+  "generator": "本机音乐工坊",
+  "generatedAt": "2026-12-06T00:11:09Z",
+  "sha256": "9b61d005f4c32edc17a1daa2dc72b21136793075a88be4124e42e46583312ebf",
+  "taskType": "text2music",
+  "sourceComposition": null,
+  "sourceScoreURL": null,
+  "sourceLicenseURL": null,
+  "sourceAudioType": null
+}
