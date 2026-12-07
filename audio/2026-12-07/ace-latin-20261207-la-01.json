@@ -1,0 +1,12 @@
+{
+  "title": "La Medida de la Calma",
+  "model": "ACE-Step 1.5 / acestep-v15-turbo",
+  "generator": "本机音乐工坊",
+  "generatedAt": "2026-12-07T00:07:13Z",
+  "sha256": "274150ce131e507d81ee391947aab2d14d5dca8487274af11024785ecbd414d9",
+  "taskType": "text2music",
+  "sourceComposition": null,
+  "sourceScoreURL": null,
+  "sourceLicenseURL": null,
+  "sourceAudioType": null
+}
