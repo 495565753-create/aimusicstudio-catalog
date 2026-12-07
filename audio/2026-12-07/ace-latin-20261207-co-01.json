@@ -1,0 +1,12 @@
+{
+  "title": "El Lugar de los Ausentes",
+  "model": "ACE-Step 1.5 / acestep-v15-turbo",
+  "generator": "本机音乐工坊",
+  "generatedAt": "2026-12-07T00:05:20Z",
+  "sha256": "8031b380415db30f517d6a810f007e386614cd870bf1d6bb2dd0c14dda8e7200",
+  "taskType": "text2music",
+  "sourceComposition": null,
+  "sourceScoreURL": null,
+  "sourceLicenseURL": null,
+  "sourceAudioType": null
+}
