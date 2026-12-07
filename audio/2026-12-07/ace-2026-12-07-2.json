@@ -1,0 +1,12 @@
+{
+  "title": "晚风来信 · 12-07",
+  "model": "ACE-Step 1.5 / acestep-v15-turbo",
+  "generator": "本机音乐工坊",
+  "generatedAt": "2026-12-07T00:02:01Z",
+  "sha256": "e524fdaf1d161903f6e0da28577514a2fb3dd42d9d50fbfc3e258142b57e62df",
+  "taskType": "text2music",
+  "sourceComposition": null,
+  "sourceScoreURL": null,
+  "sourceLicenseURL": null,
+  "sourceAudioType": null
+}
