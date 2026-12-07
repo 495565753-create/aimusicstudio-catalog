@@ -1,0 +1,12 @@
+{
+  "title": "La Sombra del Naranjo",
+  "model": "ACE-Step 1.5 / acestep-v15-turbo",
+  "generator": "本机音乐工坊",
+  "generatedAt": "2026-12-07T00:09:22Z",
+  "sha256": "88ffd75dd83c1198badfb40918c0a612397db330ed18ba2d8259ffc8f9dfebc3",
+  "taskType": "text2music",
+  "sourceComposition": null,
+  "sourceScoreURL": null,
+  "sourceLicenseURL": null,
+  "sourceAudioType": null
+}
