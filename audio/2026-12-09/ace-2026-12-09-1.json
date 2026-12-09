@@ -1,0 +1,12 @@
+{
+  "title": "城市的回声 · 12-09",
+  "model": "ACE-Step 1.5 / acestep-v15-turbo",
+  "generator": "本机音乐工坊",
+  "generatedAt": "2026-12-09T12:48:33Z",
+  "sha256": "609e874c1e3121e1b1c1a58289bc9aeb0acbeb03ddad70c67ef9ec9a8a36fa54",
+  "taskType": "text2music",
+  "sourceComposition": null,
+  "sourceScoreURL": null,
+  "sourceLicenseURL": null,
+  "sourceAudioType": null
+}
