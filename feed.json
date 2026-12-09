@@ -1,7 +1,31 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-09T12:50:09Z",
+  "generatedAt": "2026-12-09T12:53:01Z",
   "songs": [
+    {
+      "id": "ace-latin-20261209-mx-01",
+      "title": "La Casa que Dejamos Encendida",
+      "artist": "灵感音乐 · ACE-Step AI",
+      "audioURL": "https://raw.githubusercontent.com/495565753-create/aimusicstudio-catalog/main/audio/2026-12-09/ace-latin-20261209-mx-01.mp3",
+      "backupAudioURL": "https://cdn.jsdelivr.net/gh/495565753-create/aimusicstudio-catalog@main/audio/2026-12-09/ace-latin-20261209-mx-01.mp3",
+      "alternateAudioURLs": [
+        "https://gcore.jsdelivr.net/gh/495565753-create/aimusicstudio-catalog@main/audio/2026-12-09/ace-latin-20261209-mx-01.mp3"
+      ],
+      "artworkURL": "https://raw.githubusercontent.com/495565753-create/aimusicstudio-catalog/main/artwork/songs/0e9d90d1f965465d12ba.jpg?v=e0c3ef4e76",
+      "sourceURL": "https://github.com/495565753-create/aimusicstudio-catalog/blob/main/audio/2026-12-09/ace-latin-20261209-mx-01.mp3",
+      "aiEvidenceURL": "https://github.com/495565753-create/aimusicstudio-catalog/blob/main/audio/2026-12-09/ace-latin-20261209-mx-01.json",
+      "lyrics": "[Verse 1]\nLa casa guarda el sol de aquella tarde,\nla taza azul, la puerta sin cerrar;\nen cada grieta vive lo que arde,\nun modo humilde y terco de esperar.\n\n[Pre-Chorus]\nNo todo adiós se lleva lo vivido,\nni todo invierno borra el patio en flor;\nel tiempo cambia el nombre del camino,\npero no el peso dulce del amor.\n\n[Chorus]\nDejamos una luz en la ventana,\npor si la noche quiere regresar;\nno para detener la madrugada,\nsino para saber dónde empezar.\n\n[Verse 2]\nMi madre riega el árbol de granada,\ny el barrio aprende otra vez a crecer;\nla calle tiene voces renovadas,\nmas guarda aquellas risas al llover.\n\n[Bridge]\nSi vuelvo, que no sea por costumbre;\nsi parto, que no olvide agradecer.\nLa luz no es una deuda ni una cumbre:\nes alguien que te espera sin vencer.\n\n[Chorus]\nDejamos una luz en la ventana,\npor si la noche quiere regresar;\nno para detener la madrugada,\nsino para saber dónde empezar.",
+      "rights": "原创西班牙语歌词 · 本机 ACE-Step AI 生成",
+      "popularity": "原创新歌",
+      "category": "墨西哥",
+      "style": "墨西哥民谣摇滚",
+      "vocalType": "女声",
+      "durationSeconds": 90.0,
+      "publishedAt": "2026-12-09T12:53:00Z",
+      "artworkCredit": "amanderson2 · Wikimedia Commons · CC BY 2.0；灵感音乐剪裁及排版",
+      "artworkSourceURL": "https://commons.wikimedia.org/wiki/File:Row_of_colorful_buildings_and_motorbike_Campeche_Mexico_2018.jpg",
+      "artworkLicenseURL": "https://creativecommons.org/licenses/by/2.0"
+    },
     {
       "id": "ace-2026-12-09-2",
       "title": "雨后的街道 · 12-09",
@@ -17264,7 +17288,7 @@
     {
       "id": "album-latin-mx-20261027",
       "title": "墨西哥之声",
-      "subtitle": "39 首 · 本机 AI 原创",
+      "subtitle": "40 首 · 本机 AI 原创",
       "kind": "album",
       "artworkIndex": 2,
       "songIDs": [
@@ -17306,7 +17330,8 @@
         "ace-latin-20261204-mx-01",
         "ace-latin-20261205-mx-01",
         "ace-latin-20261206-mx-01",
-        "ace-latin-20261207-mx-01"
+        "ace-latin-20261207-mx-01",
+        "ace-latin-20261209-mx-01"
       ],
       "artworkURL": "https://raw.githubusercontent.com/495565753-create/aimusicstudio-catalog/main/artwork/albums/a623d4c4e17d8c24ad18.jpg?v=78c96f5b84",
       "artworkCredit": "amanderson2 · Wikimedia Commons · CC BY 2.0；灵感音乐剪裁及排版",
@@ -18816,6 +18841,7 @@
       "kind": "playlist",
       "artworkIndex": 1,
       "songIDs": [
+        "ace-latin-20261209-mx-01",
         "ace-2026-12-09-2",
         "ace-2026-12-09-1",
         "ace-latin-20261207-mx-01",
@@ -18854,8 +18880,7 @@
         "ace-2026-11-29-2",
         "ace-2026-11-29-1",
         "ace-latin-20261128-mx-01",
-        "ace-latin-20261128-la-01",
-        "ace-latin-20261128-co-01"
+        "ace-latin-20261128-la-01"
       ],
       "artworkURL": "https://raw.githubusercontent.com/495565753-create/aimusicstudio-catalog/main/artwork/albums/00c221117344146cde57.jpg?v=144744d4d4",
       "artworkCredit": "NASA Earth Observatory · Wikimedia Commons · Public domain；灵感音乐剪裁及排版",

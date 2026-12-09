@@ -1,0 +1,12 @@
+{
+  "title": "La Casa que Dejamos Encendida",
+  "model": "ACE-Step 1.5 / acestep-v15-turbo",
+  "generator": "本机音乐工坊",
+  "generatedAt": "2026-12-09T12:53:00Z",
+  "sha256": "36d181cf15e1264b36e27250b50d7931e4f9b56d5a9f03ae68a3ecca32933b19",
+  "taskType": "text2music",
+  "sourceComposition": null,
+  "sourceScoreURL": null,
+  "sourceLicenseURL": null,
+  "sourceAudioType": null
+}
