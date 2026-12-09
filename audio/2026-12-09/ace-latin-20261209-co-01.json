@@ -1,0 +1,12 @@
+{
+  "title": "La Orilla También Recuerda",
+  "model": "ACE-Step 1.5 / acestep-v15-turbo",
+  "generator": "本机音乐工坊",
+  "generatedAt": "2026-12-09T12:54:55Z",
+  "sha256": "4938de7de28dd0eed5b5fa02994aeda5dea11dea1a7ea5257cb11fc9b7e503b0",
+  "taskType": "text2music",
+  "sourceComposition": null,
+  "sourceScoreURL": null,
+  "sourceLicenseURL": null,
+  "sourceAudioType": null
+}

@@ -1,7 +1,31 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-09T12:53:01Z",
+  "generatedAt": "2026-12-09T12:54:55Z",
   "songs": [
+    {
+      "id": "ace-latin-20261209-co-01",
+      "title": "La Orilla También Recuerda",
+      "artist": "灵感音乐 · ACE-Step AI",
+      "audioURL": "https://raw.githubusercontent.com/495565753-create/aimusicstudio-catalog/main/audio/2026-12-09/ace-latin-20261209-co-01.mp3",
+      "backupAudioURL": "https://cdn.jsdelivr.net/gh/495565753-create/aimusicstudio-catalog@main/audio/2026-12-09/ace-latin-20261209-co-01.mp3",
+      "alternateAudioURLs": [
+        "https://gcore.jsdelivr.net/gh/495565753-create/aimusicstudio-catalog@main/audio/2026-12-09/ace-latin-20261209-co-01.mp3"
+      ],
+      "artworkURL": "https://raw.githubusercontent.com/495565753-create/aimusicstudio-catalog/main/artwork/songs/3d2425722b61d97c8641.jpg?v=b00dae2460",
+      "sourceURL": "https://github.com/495565753-create/aimusicstudio-catalog/blob/main/audio/2026-12-09/ace-latin-20261209-co-01.mp3",
+      "aiEvidenceURL": "https://github.com/495565753-create/aimusicstudio-catalog/blob/main/audio/2026-12-09/ace-latin-20261209-co-01.json",
+      "lyrics": "[Verse 1]\nEl río lleva nombres que no dice,\nlos deja junto al puerto al anochecer;\nla sal conoce el mapa de quien vuelve,\ny el viento sabe a quién vio partir ayer.\n\n[Chorus]\nLa orilla también recuerda\nlo que el agua se llevó;\nno hay distancia que disuelva\nla raíz de una canción.\n\n[Verse 2]\nMi abuelo hacía barcos de madera\npara enseñarnos rumbo y paciencia;\ndecía: “No es más libre quien se aleja,\nsino quien vuelve entero a su conciencia”.\n\n[Chorus]\nLa orilla también recuerda\nlo que el agua se llevó;\nno hay distancia que disuelva\nla raíz de una canción.\n\n[Bridge]\nSi cambia el cauce, cambia la manera;\nla fuente no renuncia a su verdad.\nLa tierra que nos llama desde lejos\ntambién merece nuestra dignidad.\n\n[Outro]\nLa raíz de una canción,\nla orilla guarda su voz.",
+      "rights": "原创西班牙语歌词 · 本机 ACE-Step AI 生成",
+      "popularity": "原创新歌",
+      "category": "哥伦比亚",
+      "style": "哥伦比亚加勒比坎比亚",
+      "vocalType": "男声",
+      "durationSeconds": 90.0,
+      "publishedAt": "2026-12-09T12:54:55Z",
+      "artworkCredit": "Bernard Gagnon · Wikimedia Commons · CC BY-SA 4.0；灵感音乐剪裁及排版",
+      "artworkSourceURL": "https://commons.wikimedia.org/wiki/File:Buildings_in_Cartagena,_Colombia_01.jpg",
+      "artworkLicenseURL": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
     {
       "id": "ace-latin-20261209-mx-01",
       "title": "La Casa que Dejamos Encendida",
@@ -17393,7 +17417,7 @@
     {
       "id": "album-latin-co-20261027",
       "title": "哥伦比亚节奏",
-      "subtitle": "39 首 · 本机 AI 原创",
+      "subtitle": "40 首 · 本机 AI 原创",
       "kind": "album",
       "artworkIndex": 6,
       "songIDs": [
@@ -17435,7 +17459,8 @@
         "ace-latin-20261204-co-01",
         "ace-latin-20261205-co-01",
         "ace-latin-20261206-co-01",
-        "ace-latin-20261207-co-01"
+        "ace-latin-20261207-co-01",
+        "ace-latin-20261209-co-01"
       ],
       "artworkURL": "https://raw.githubusercontent.com/495565753-create/aimusicstudio-catalog/main/artwork/albums/730c04049ccbee73ed78.jpg?v=ac1cec4693",
       "artworkCredit": "Bernard Gagnon · Wikimedia Commons · CC BY-SA 4.0；灵感音乐剪裁及排版",
@@ -18841,6 +18866,7 @@
       "kind": "playlist",
       "artworkIndex": 1,
       "songIDs": [
+        "ace-latin-20261209-co-01",
         "ace-latin-20261209-mx-01",
         "ace-2026-12-09-2",
         "ace-2026-12-09-1",
@@ -18879,8 +18905,7 @@
         "ace-latin-20261129-co-01",
         "ace-2026-11-29-2",
         "ace-2026-11-29-1",
-        "ace-latin-20261128-mx-01",
-        "ace-latin-20261128-la-01"
+        "ace-latin-20261128-mx-01"
       ],
       "artworkURL": "https://raw.githubusercontent.com/495565753-create/aimusicstudio-catalog/main/artwork/albums/00c221117344146cde57.jpg?v=144744d4d4",
       "artworkCredit": "NASA Earth Observatory · Wikimedia Commons · Public domain；灵感音乐剪裁及排版",
