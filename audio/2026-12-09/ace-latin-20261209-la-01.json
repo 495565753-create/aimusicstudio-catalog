@@ -1,0 +1,12 @@
+{
+  "title": "El Peso de una Palabra",
+  "model": "ACE-Step 1.5 / acestep-v15-turbo",
+  "generator": "本机音乐工坊",
+  "generatedAt": "2026-12-09T12:56:50Z",
+  "sha256": "cfc72a6530bc585881379fc9bc7881a9e04c526d0373ac61c8ad8c800d89bd98",
+  "taskType": "text2music",
+  "sourceComposition": null,
+  "sourceScoreURL": null,
+  "sourceLicenseURL": null,
+  "sourceAudioType": null
+}
