@@ -1,0 +1,12 @@
+{
+  "title": "La Ciudad que Cabe en una Mesa",
+  "model": "ACE-Step 1.5 / acestep-v15-turbo",
+  "generator": "本机音乐工坊",
+  "generatedAt": "2026-12-10T00:19:25Z",
+  "sha256": "47deddd06f641a10ea811d63f3e457d5c7e192531bbf53ed3b30c7420c3800c3",
+  "taskType": "text2music",
+  "sourceComposition": null,
+  "sourceScoreURL": null,
+  "sourceLicenseURL": null,
+  "sourceAudioType": null
+}

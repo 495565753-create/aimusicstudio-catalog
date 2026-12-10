@@ -1,7 +1,31 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-10T00:17:18Z",
+  "generatedAt": "2026-12-10T00:19:25Z",
   "songs": [
+    {
+      "id": "ace-latin-20261210-la-01",
+      "title": "La Ciudad que Cabe en una Mesa",
+      "artist": "灵感音乐 · ACE-Step AI",
+      "audioURL": "https://raw.githubusercontent.com/495565753-create/aimusicstudio-catalog/main/audio/2026-12-10/ace-latin-20261210-la-01.mp3",
+      "backupAudioURL": "https://cdn.jsdelivr.net/gh/495565753-create/aimusicstudio-catalog@main/audio/2026-12-10/ace-latin-20261210-la-01.mp3",
+      "alternateAudioURLs": [
+        "https://gcore.jsdelivr.net/gh/495565753-create/aimusicstudio-catalog@main/audio/2026-12-10/ace-latin-20261210-la-01.mp3"
+      ],
+      "artworkURL": "https://raw.githubusercontent.com/495565753-create/aimusicstudio-catalog/main/artwork/songs/198d7afda284363ffa5d.jpg?v=b12a16b9d1",
+      "sourceURL": "https://github.com/495565753-create/aimusicstudio-catalog/blob/main/audio/2026-12-10/ace-latin-20261210-la-01.mp3",
+      "aiEvidenceURL": "https://github.com/495565753-create/aimusicstudio-catalog/blob/main/audio/2026-12-10/ace-latin-20261210-la-01.json",
+      "lyrics": "[Verse 1]\nCada quien llegó con su domingo,\ncon su acento, su cansancio y su color;\nuna silla quedó junto al pasillo,\ny el café fue haciendo sitio al corazón.\n\n[Verse 2]\nLa vecina trajo historias de otro puerto,\nel muchacho habló del barrio que dejó;\ncuando alguien preguntó sin tener prisa,\nlo que era extraño se volvió conversación.\n\n[Chorus]\nEn una mesa cabe una ciudad,\nsi dejamos un espacio para el otro;\nno hace falta pensar igual,\nbasta un pan que se comparte poco a poco.\n\n[Verse 3]\nAfuera el ruido exige una respuesta,\ny en la pantalla todo quiere dividir;\naquí aprendemos que la diferencia\nno es una puerta que se tenga que cerrar.\n\n[Bridge]\nQue mañana no olvidemos estos nombres,\nni la calma que costó escuchar;\nla esperanza no se anuncia con tambores,\nse construye cuando vuelves a invitar.\n\n[Chorus]\nEn una mesa cabe una ciudad,\nsi dejamos un espacio para el otro;\nno hace falta pensar igual,\nbasta un pan que se comparte poco a poco.",
+      "rights": "原创西班牙语歌词 · 本机 ACE-Step AI 生成",
+      "popularity": "原创新歌",
+      "category": "拉丁",
+      "style": "拉丁灵魂爵士",
+      "vocalType": "男声",
+      "durationSeconds": 90.0,
+      "publishedAt": "2026-12-10T00:19:25Z",
+      "artworkCredit": "Dave Gonzalez Formerly Mr G Photoimaging · Wikimedia Commons · CC BY 3.0；灵感音乐剪裁及排版",
+      "artworkSourceURL": "https://commons.wikimedia.org/wiki/File:A_Colorful_Side_Street_View_Cartagena_Postcards_(168852045).jpeg",
+      "artworkLicenseURL": "https://creativecommons.org/licenses/by/3.0"
+    },
     {
       "id": "ace-latin-20261210-co-01",
       "title": "Donde la Montaña Da su Agua",
@@ -17484,7 +17508,7 @@
     {
       "id": "album-latin-la-20261027",
       "title": "拉丁热浪",
-      "subtitle": "40 首 · 本机 AI 原创",
+      "subtitle": "41 首 · 本机 AI 原创",
       "kind": "album",
       "artworkIndex": 9,
       "songIDs": [
@@ -17527,7 +17551,8 @@
         "ace-latin-20261205-la-01",
         "ace-latin-20261206-la-01",
         "ace-latin-20261207-la-01",
-        "ace-latin-20261209-la-01"
+        "ace-latin-20261209-la-01",
+        "ace-latin-20261210-la-01"
       ],
       "artworkURL": "https://raw.githubusercontent.com/495565753-create/aimusicstudio-catalog/main/artwork/albums/b99c46088b421bf17077.jpg?v=48a504dd39",
       "artworkCredit": "Dave Gonzalez Formerly Mr G Photoimaging · Wikimedia Commons · CC BY 3.0；灵感音乐剪裁及排版",
@@ -18989,6 +19014,7 @@
       "kind": "playlist",
       "artworkIndex": 1,
       "songIDs": [
+        "ace-latin-20261210-la-01",
         "ace-latin-20261210-co-01",
         "ace-latin-20261210-mx-01",
         "ace-2026-12-10-2",
@@ -19027,8 +19053,7 @@
         "ace-latin-20261201-la-01",
         "ace-latin-20261201-co-01",
         "ace-2026-12-01-2",
-        "ace-2026-12-01-1",
-        "ace-latin-20261129-mx-01"
+        "ace-2026-12-01-1"
       ],
       "artworkURL": "https://raw.githubusercontent.com/495565753-create/aimusicstudio-catalog/main/artwork/albums/00c221117344146cde57.jpg?v=144744d4d4",
       "artworkCredit": "NASA Earth Observatory · Wikimedia Commons · Public domain；灵感音乐剪裁及排版",
