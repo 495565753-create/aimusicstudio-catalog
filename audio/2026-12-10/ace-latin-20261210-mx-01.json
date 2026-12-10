@@ -1,0 +1,12 @@
+{
+  "title": "El Oficio de Volver",
+  "model": "ACE-Step 1.5 / acestep-v15-turbo",
+  "generator": "本机音乐工坊",
+  "generatedAt": "2026-12-10T00:15:13Z",
+  "sha256": "f3f39f684287a1eca7faad4b1cc4a24a749761d5c3a462accff3ed958baaad1a",
+  "taskType": "text2music",
+  "sourceComposition": null,
+  "sourceScoreURL": null,
+  "sourceLicenseURL": null,
+  "sourceAudioType": null
+}

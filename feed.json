@@ -1,7 +1,31 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-10T00:11:04Z",
+  "generatedAt": "2026-12-10T00:15:13Z",
   "songs": [
+    {
+      "id": "ace-latin-20261210-mx-01",
+      "title": "El Oficio de Volver",
+      "artist": "灵感音乐 · ACE-Step AI",
+      "audioURL": "https://raw.githubusercontent.com/495565753-create/aimusicstudio-catalog/main/audio/2026-12-10/ace-latin-20261210-mx-01.mp3",
+      "backupAudioURL": "https://cdn.jsdelivr.net/gh/495565753-create/aimusicstudio-catalog@main/audio/2026-12-10/ace-latin-20261210-mx-01.mp3",
+      "alternateAudioURLs": [
+        "https://gcore.jsdelivr.net/gh/495565753-create/aimusicstudio-catalog@main/audio/2026-12-10/ace-latin-20261210-mx-01.mp3"
+      ],
+      "artworkURL": "https://raw.githubusercontent.com/495565753-create/aimusicstudio-catalog/main/artwork/songs/63cc06f8c9b0acd091d8.jpg?v=2a38f5db94",
+      "sourceURL": "https://github.com/495565753-create/aimusicstudio-catalog/blob/main/audio/2026-12-10/ace-latin-20261210-mx-01.mp3",
+      "aiEvidenceURL": "https://github.com/495565753-create/aimusicstudio-catalog/blob/main/audio/2026-12-10/ace-latin-20261210-mx-01.json",
+      "lyrics": "[Verse 1]\nAprendí de mi padre a afilar la herramienta,\na escuchar cuando el cielo cambiaba de voz;\nél decía que el campo no admite promesas,\nsolo manos constantes y un poco de sol.\n\n[Verse 2]\nYo me fui tras las luces de calles ajenas,\ncon la prisa de quien no se sabe quedar;\npero el polvo del patio, la vieja alacena,\nme enseñaron que irse también es mirar.\n\n[Chorus]\nVolver no es desandar lo vivido,\nni pedirle al ayer que nos dé la razón;\nes llegar con el pecho más limpio,\ny ofrecer lo aprendido en la misma canción.\n\n[Verse 3]\nHoy la mesa está puesta, la tarde se inclina,\nmi hermana se ríe, mi madre hace pan;\nno hay discurso que alcance a nombrar la alegría\nde encontrar que los nuestros aún saben esperar.\n\n[Bridge]\nQue la vida nos lleve por rutas distintas,\nque nos cambie la lluvia, la edad y el lugar;\nsi guardamos respeto en la voz y en la vida,\nhabrá siempre una puerta que podamos llamar.\n\n[Chorus]\nVolver no es desandar lo vivido,\nni pedirle al ayer que nos dé la razón;\nes llegar con el pecho más limpio,\ny ofrecer lo aprendido en la misma canción.",
+      "rights": "原创西班牙语歌词 · 本机 ACE-Step AI 生成",
+      "popularity": "原创新歌",
+      "category": "墨西哥",
+      "style": "墨西哥乡村民谣",
+      "vocalType": "男声",
+      "durationSeconds": 90.0,
+      "publishedAt": "2026-12-10T00:15:13Z",
+      "artworkCredit": "amanderson2 · Wikimedia Commons · CC BY 2.0；灵感音乐剪裁及排版",
+      "artworkSourceURL": "https://commons.wikimedia.org/wiki/File:Row_of_colorful_buildings_and_motorbike_Campeche_Mexico_2018.jpg",
+      "artworkLicenseURL": "https://creativecommons.org/licenses/by/2.0"
+    },
     {
       "id": "ace-2026-12-10-2",
       "title": "海边的灯 · 12-10",
@@ -17382,7 +17406,7 @@
     {
       "id": "album-latin-mx-20261027",
       "title": "墨西哥之声",
-      "subtitle": "40 首 · 本机 AI 原创",
+      "subtitle": "41 首 · 本机 AI 原创",
       "kind": "album",
       "artworkIndex": 2,
       "songIDs": [
@@ -17425,7 +17449,8 @@
         "ace-latin-20261205-mx-01",
         "ace-latin-20261206-mx-01",
         "ace-latin-20261207-mx-01",
-        "ace-latin-20261209-mx-01"
+        "ace-latin-20261209-mx-01",
+        "ace-latin-20261210-mx-01"
       ],
       "artworkURL": "https://raw.githubusercontent.com/495565753-create/aimusicstudio-catalog/main/artwork/albums/a623d4c4e17d8c24ad18.jpg?v=78c96f5b84",
       "artworkCredit": "amanderson2 · Wikimedia Commons · CC BY 2.0；灵感音乐剪裁及排版",
@@ -18939,6 +18964,7 @@
       "kind": "playlist",
       "artworkIndex": 1,
       "songIDs": [
+        "ace-latin-20261210-mx-01",
         "ace-2026-12-10-2",
         "ace-2026-12-10-1",
         "ace-latin-20261209-la-01",
@@ -18977,8 +19003,7 @@
         "ace-2026-12-01-2",
         "ace-2026-12-01-1",
         "ace-latin-20261129-mx-01",
-        "ace-latin-20261129-la-01",
-        "ace-latin-20261129-co-01"
+        "ace-latin-20261129-la-01"
       ],
       "artworkURL": "https://raw.githubusercontent.com/495565753-create/aimusicstudio-catalog/main/artwork/albums/00c221117344146cde57.jpg?v=144744d4d4",
       "artworkCredit": "NASA Earth Observatory · Wikimedia Commons · Public domain；灵感音乐剪裁及排版",
