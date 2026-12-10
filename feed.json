@@ -1,7 +1,31 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-10T00:15:13Z",
+  "generatedAt": "2026-12-10T00:17:18Z",
   "songs": [
+    {
+      "id": "ace-latin-20261210-co-01",
+      "title": "Donde la Montaña Da su Agua",
+      "artist": "灵感音乐 · ACE-Step AI",
+      "audioURL": "https://raw.githubusercontent.com/495565753-create/aimusicstudio-catalog/main/audio/2026-12-10/ace-latin-20261210-co-01.mp3",
+      "backupAudioURL": "https://cdn.jsdelivr.net/gh/495565753-create/aimusicstudio-catalog@main/audio/2026-12-10/ace-latin-20261210-co-01.mp3",
+      "alternateAudioURLs": [
+        "https://gcore.jsdelivr.net/gh/495565753-create/aimusicstudio-catalog@main/audio/2026-12-10/ace-latin-20261210-co-01.mp3"
+      ],
+      "artworkURL": "https://raw.githubusercontent.com/495565753-create/aimusicstudio-catalog/main/artwork/songs/d7845836c747a9dfe57a.jpg?v=6eafa986e2",
+      "sourceURL": "https://github.com/495565753-create/aimusicstudio-catalog/blob/main/audio/2026-12-10/ace-latin-20261210-co-01.mp3",
+      "aiEvidenceURL": "https://github.com/495565753-create/aimusicstudio-catalog/blob/main/audio/2026-12-10/ace-latin-20261210-co-01.json",
+      "lyrics": "[Verse 1]\nLa montaña no pregunta quién merece\nel hilo transparente que dejó;\nlo reparte entre los huertos y las casas,\nlo hace canto cuando roza un mirador.\n\n[Verse 2]\nEn la plaza, una mujer guarda semillas\nque heredó de quienes ya no están aquí;\nlas comparte sin contar lo que le cuesta,\nporque sabe que mañana empieza así.\n\n[Chorus]\nDonde la montaña da su agua,\nque nadie cierre el paso al manantial;\nla abundancia no se mide por la carga,\nsino en cuántas manos puede alimentar.\n\n[Verse 3]\nHay caminos que se abren con cuidado,\ncon la escucha que precede a la opinión;\ncuando el otro tiene sitio a nuestro lado,\nse hace fértil hasta el suelo más común.\n\n[Bridge]\nSi la tierra nos confía su corriente,\nno es un premio que podamos retener;\nes un pacto entre la fuente y tanta gente,\nun deber de devolver y proteger.\n\n[Chorus]\nDonde la montaña da su agua,\nque nadie cierre el paso al manantial;\nla abundancia no se mide por la carga,\nsino en cuántas manos puede alimentar.",
+      "rights": "原创西班牙语歌词 · 本机 ACE-Step AI 生成",
+      "popularity": "原创新歌",
+      "category": "哥伦比亚",
+      "style": "哥伦比亚安第斯民谣",
+      "vocalType": "女声",
+      "durationSeconds": 90.0,
+      "publishedAt": "2026-12-10T00:17:18Z",
+      "artworkCredit": "Bernard Gagnon · Wikimedia Commons · CC BY-SA 4.0；灵感音乐剪裁及排版",
+      "artworkSourceURL": "https://commons.wikimedia.org/wiki/File:Buildings_in_Cartagena,_Colombia_01.jpg",
+      "artworkLicenseURL": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
     {
       "id": "ace-latin-20261210-mx-01",
       "title": "El Oficio de Volver",
@@ -17513,7 +17537,7 @@
     {
       "id": "album-latin-co-20261027",
       "title": "哥伦比亚节奏",
-      "subtitle": "40 首 · 本机 AI 原创",
+      "subtitle": "41 首 · 本机 AI 原创",
       "kind": "album",
       "artworkIndex": 6,
       "songIDs": [
@@ -17556,7 +17580,8 @@
         "ace-latin-20261205-co-01",
         "ace-latin-20261206-co-01",
         "ace-latin-20261207-co-01",
-        "ace-latin-20261209-co-01"
+        "ace-latin-20261209-co-01",
+        "ace-latin-20261210-co-01"
       ],
       "artworkURL": "https://raw.githubusercontent.com/495565753-create/aimusicstudio-catalog/main/artwork/albums/730c04049ccbee73ed78.jpg?v=ac1cec4693",
       "artworkCredit": "Bernard Gagnon · Wikimedia Commons · CC BY-SA 4.0；灵感音乐剪裁及排版",
@@ -18964,6 +18989,7 @@
       "kind": "playlist",
       "artworkIndex": 1,
       "songIDs": [
+        "ace-latin-20261210-co-01",
         "ace-latin-20261210-mx-01",
         "ace-2026-12-10-2",
         "ace-2026-12-10-1",
@@ -19002,8 +19028,7 @@
         "ace-latin-20261201-co-01",
         "ace-2026-12-01-2",
         "ace-2026-12-01-1",
-        "ace-latin-20261129-mx-01",
-        "ace-latin-20261129-la-01"
+        "ace-latin-20261129-mx-01"
       ],
       "artworkURL": "https://raw.githubusercontent.com/495565753-create/aimusicstudio-catalog/main/artwork/albums/00c221117344146cde57.jpg?v=144744d4d4",
       "artworkCredit": "NASA Earth Observatory · Wikimedia Commons · Public domain；灵感音乐剪裁及排版",

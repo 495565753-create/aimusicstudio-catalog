@@ -1,0 +1,12 @@
+{
+  "title": "Donde la Montaña Da su Agua",
+  "model": "ACE-Step 1.5 / acestep-v15-turbo",
+  "generator": "本机音乐工坊",
+  "generatedAt": "2026-12-10T00:17:18Z",
+  "sha256": "5111ed27d91eb6d67173dff2605dd644180edccf48fbe7d95de9238774ba29f3",
+  "taskType": "text2music",
+  "sourceComposition": null,
+  "sourceScoreURL": null,
+  "sourceLicenseURL": null,
+  "sourceAudioType": null
+}
