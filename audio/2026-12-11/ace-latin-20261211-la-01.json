@@ -1,0 +1,12 @@
+{
+  "title": "Un Lugar para la Pregunta",
+  "model": "ACE-Step 1.5 / acestep-v15-turbo",
+  "generator": "本机音乐工坊",
+  "generatedAt": "2026-12-11T03:04:22Z",
+  "sha256": "974dff0e27d6a2af9be02e5721ac61d2dbcb8f8e0ec8d5d6da268f215d64f668",
+  "taskType": "text2music",
+  "sourceComposition": null,
+  "sourceScoreURL": null,
+  "sourceLicenseURL": null,
+  "sourceAudioType": null
+}

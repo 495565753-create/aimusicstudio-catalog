@@ -1,7 +1,31 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-11T02:58:40Z",
+  "generatedAt": "2026-12-11T03:04:22Z",
   "songs": [
+    {
+      "id": "ace-latin-20261211-la-01",
+      "title": "Un Lugar para la Pregunta",
+      "artist": "灵感音乐 · ACE-Step AI",
+      "audioURL": "https://raw.githubusercontent.com/495565753-create/aimusicstudio-catalog/main/audio/2026-12-11/ace-latin-20261211-la-01.mp3",
+      "backupAudioURL": "https://cdn.jsdelivr.net/gh/495565753-create/aimusicstudio-catalog@main/audio/2026-12-11/ace-latin-20261211-la-01.mp3",
+      "alternateAudioURLs": [
+        "https://gcore.jsdelivr.net/gh/495565753-create/aimusicstudio-catalog@main/audio/2026-12-11/ace-latin-20261211-la-01.mp3"
+      ],
+      "artworkURL": "https://raw.githubusercontent.com/495565753-create/aimusicstudio-catalog/main/artwork/songs/0b7e6e9ff59ed3c32cb5.jpg?v=7b7391ce55",
+      "sourceURL": "https://github.com/495565753-create/aimusicstudio-catalog/blob/main/audio/2026-12-11/ace-latin-20261211-la-01.mp3",
+      "aiEvidenceURL": "https://github.com/495565753-create/aimusicstudio-catalog/blob/main/audio/2026-12-11/ace-latin-20261211-la-01.json",
+      "lyrics": "[Verse 1]\nEn la esquina alguien vende mandarinas,\notro espera una llamada que no va;\nla ciudad reparte luces y bocinas,\npero nunca explica cómo hay que aguantar.\n\n[Verse 2]\nUna mesa junto al vidrio está vacía,\nla ocupamos sin saber qué conversar;\ncon un gesto se hizo menos larga el día,\ncon silencio nos pudimos encontrar.\n\n[Chorus]\nDeja un lugar para la pregunta,\npara el relato que no sabe a dónde ir;\nno toda herida pide una respuesta,\na veces solo quiere existir.\n\n[Verse 3]\nHablamos de los planes que dejamos,\nde los miedos que aprendimos a esconder;\ny al nombrarlos, poco a poco comprendimos\nque pedir compañía también es crecer.\n\n[Bridge]\nCuando el mundo se acelere y nos aparte,\nque la escucha nos devuelva a lo esencial;\nuna vida cabe entera en un instante\nsi alguien mira sin querer juzgar.\n\n[Chorus]\nDeja un lugar para la pregunta,\npara el relato que no sabe a dónde ir;\nno toda herida pide una respuesta,\na veces solo quiere existir.",
+      "rights": "原创西班牙语歌词 · 本机 ACE-Step AI 生成",
+      "popularity": "原创新歌",
+      "category": "拉丁",
+      "style": "拉丁爵士流行",
+      "vocalType": "女声",
+      "durationSeconds": 90.0,
+      "publishedAt": "2026-12-11T03:04:22Z",
+      "artworkCredit": "Dave Gonzalez Formerly Mr G Photoimaging · Wikimedia Commons · CC BY 3.0；灵感音乐剪裁及排版",
+      "artworkSourceURL": "https://commons.wikimedia.org/wiki/File:A_Colorful_Side_Street_View_Cartagena_Postcards_(168852045).jpeg",
+      "artworkLicenseURL": "https://creativecommons.org/licenses/by/3.0"
+    },
     {
       "id": "ace-latin-20261211-co-01",
       "title": "La Niebla Abre su Ventana",
@@ -17603,7 +17627,7 @@
     {
       "id": "album-latin-la-20261027",
       "title": "拉丁热浪",
-      "subtitle": "41 首 · 本机 AI 原创",
+      "subtitle": "42 首 · 本机 AI 原创",
       "kind": "album",
       "artworkIndex": 9,
       "songIDs": [
@@ -17647,7 +17671,8 @@
         "ace-latin-20261206-la-01",
         "ace-latin-20261207-la-01",
         "ace-latin-20261209-la-01",
-        "ace-latin-20261210-la-01"
+        "ace-latin-20261210-la-01",
+        "ace-latin-20261211-la-01"
       ],
       "artworkURL": "https://raw.githubusercontent.com/495565753-create/aimusicstudio-catalog/main/artwork/albums/b99c46088b421bf17077.jpg?v=48a504dd39",
       "artworkCredit": "Dave Gonzalez Formerly Mr G Photoimaging · Wikimedia Commons · CC BY 3.0；灵感音乐剪裁及排版",
@@ -19112,6 +19137,7 @@
       "kind": "playlist",
       "artworkIndex": 1,
       "songIDs": [
+        "ace-latin-20261211-la-01",
         "ace-latin-20261211-co-01",
         "ace-latin-20261211-mx-01",
         "ace-2026-12-11-2",
@@ -19150,8 +19176,7 @@
         "ace-latin-20261202-la-01",
         "ace-latin-20261202-co-01",
         "ace-2026-12-02-2",
-        "ace-2026-12-02-1",
-        "ace-latin-20261201-mx-01"
+        "ace-2026-12-02-1"
       ],
       "artworkURL": "https://raw.githubusercontent.com/495565753-create/aimusicstudio-catalog/main/artwork/albums/00c221117344146cde57.jpg?v=144744d4d4",
       "artworkCredit": "NASA Earth Observatory · Wikimedia Commons · Public domain；灵感音乐剪裁及排版",
