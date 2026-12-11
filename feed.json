@@ -1,7 +1,31 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-11T02:50:04Z",
+  "generatedAt": "2026-12-11T02:54:54Z",
   "songs": [
+    {
+      "id": "ace-latin-20261211-mx-01",
+      "title": "La Tierra Bajo las Uñas",
+      "artist": "灵感音乐 · ACE-Step AI",
+      "audioURL": "https://raw.githubusercontent.com/495565753-create/aimusicstudio-catalog/main/audio/2026-12-11/ace-latin-20261211-mx-01.mp3",
+      "backupAudioURL": "https://cdn.jsdelivr.net/gh/495565753-create/aimusicstudio-catalog@main/audio/2026-12-11/ace-latin-20261211-mx-01.mp3",
+      "alternateAudioURLs": [
+        "https://gcore.jsdelivr.net/gh/495565753-create/aimusicstudio-catalog@main/audio/2026-12-11/ace-latin-20261211-mx-01.mp3"
+      ],
+      "artworkURL": "https://raw.githubusercontent.com/495565753-create/aimusicstudio-catalog/main/artwork/songs/8eb66e4e3675913d3eb9.jpg?v=6cf5f6b951",
+      "sourceURL": "https://github.com/495565753-create/aimusicstudio-catalog/blob/main/audio/2026-12-11/ace-latin-20261211-mx-01.mp3",
+      "aiEvidenceURL": "https://github.com/495565753-create/aimusicstudio-catalog/blob/main/audio/2026-12-11/ace-latin-20261211-mx-01.json",
+      "lyrics": "[Verse 1]\nMi abuela conocía el pulso de la tierra\npor el modo en que se abría el temporal;\nno leía los presagios en las piedras,\npero sabía cuándo había que esperar.\n\n[Verse 2]\nCon las manos agrietadas por el surco\nlevantaba cada brote sin hablar;\nme enseñó que ningún fruto nace solo,\nque hasta el árbol necesita un buen lugar.\n\n[Chorus]\nLlevo tierra bajo las uñas,\nllevo nombres que no voy a olvidar;\nlo que somos no se compra ni se apura,\ncrece lento si lo sabes cuidar.\n\n[Verse 3]\nHoy regreso por la senda de mezquites,\ncon preguntas que no pude resolver;\ny en el patio, entre macetas y jazmines,\nveo respuestas que comienzan a crecer.\n\n[Bridge]\nQue el trabajo no nos quite la ternura,\nque el cansancio no nos robe la verdad;\nquien comparte la semilla y la escucha\nhace hogar incluso en la dificultad.\n\n[Chorus]\nLlevo tierra bajo las uñas,\nllevo nombres que no voy a olvidar;\nlo que somos no se compra ni se apura,\ncrece lento si lo sabes cuidar.",
+      "rights": "原创西班牙语歌词 · 本机 ACE-Step AI 生成",
+      "popularity": "原创新歌",
+      "category": "墨西哥",
+      "style": "墨西哥原声民谣",
+      "vocalType": "女声",
+      "durationSeconds": 90.0,
+      "publishedAt": "2026-12-11T02:54:54Z",
+      "artworkCredit": "amanderson2 · Wikimedia Commons · CC BY 2.0；灵感音乐剪裁及排版",
+      "artworkSourceURL": "https://commons.wikimedia.org/wiki/File:Row_of_colorful_buildings_and_motorbike_Campeche_Mexico_2018.jpg",
+      "artworkLicenseURL": "https://creativecommons.org/licenses/by/2.0"
+    },
     {
       "id": "ace-2026-12-11-2",
       "title": "把光留住 · 12-11",
@@ -17500,7 +17524,7 @@
     {
       "id": "album-latin-mx-20261027",
       "title": "墨西哥之声",
-      "subtitle": "41 首 · 本机 AI 原创",
+      "subtitle": "42 首 · 本机 AI 原创",
       "kind": "album",
       "artworkIndex": 2,
       "songIDs": [
@@ -17544,7 +17568,8 @@
         "ace-latin-20261206-mx-01",
         "ace-latin-20261207-mx-01",
         "ace-latin-20261209-mx-01",
-        "ace-latin-20261210-mx-01"
+        "ace-latin-20261210-mx-01",
+        "ace-latin-20261211-mx-01"
       ],
       "artworkURL": "https://raw.githubusercontent.com/495565753-create/aimusicstudio-catalog/main/artwork/albums/a623d4c4e17d8c24ad18.jpg?v=78c96f5b84",
       "artworkCredit": "amanderson2 · Wikimedia Commons · CC BY 2.0；灵感音乐剪裁及排版",
@@ -19062,6 +19087,7 @@
       "kind": "playlist",
       "artworkIndex": 1,
       "songIDs": [
+        "ace-latin-20261211-mx-01",
         "ace-2026-12-11-2",
         "ace-2026-12-11-1",
         "ace-latin-20261210-la-01",
@@ -19100,8 +19126,7 @@
         "ace-2026-12-02-2",
         "ace-2026-12-02-1",
         "ace-latin-20261201-mx-01",
-        "ace-latin-20261201-la-01",
-        "ace-latin-20261201-co-01"
+        "ace-latin-20261201-la-01"
       ],
       "artworkURL": "https://raw.githubusercontent.com/495565753-create/aimusicstudio-catalog/main/artwork/albums/00c221117344146cde57.jpg?v=144744d4d4",
       "artworkCredit": "NASA Earth Observatory · Wikimedia Commons · Public domain；灵感音乐剪裁及排版",

@@ -1,0 +1,12 @@
+{
+  "title": "La Tierra Bajo las Uñas",
+  "model": "ACE-Step 1.5 / acestep-v15-turbo",
+  "generator": "本机音乐工坊",
+  "generatedAt": "2026-12-11T02:54:54Z",
+  "sha256": "d6454b82b6ca623fb607554fa3b2af529862e918efc9a26032b1746c8007662f",
+  "taskType": "text2music",
+  "sourceComposition": null,
+  "sourceScoreURL": null,
+  "sourceLicenseURL": null,
+  "sourceAudioType": null
+}
