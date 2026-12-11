@@ -1,0 +1,12 @@
+{
+  "title": "La Niebla Abre su Ventana",
+  "model": "ACE-Step 1.5 / acestep-v15-turbo",
+  "generator": "本机音乐工坊",
+  "generatedAt": "2026-12-11T02:58:40Z",
+  "sha256": "bba8f79621f44a13c38aed7d4c7083238269446b16faf17833291485ddf67f49",
+  "taskType": "text2music",
+  "sourceComposition": null,
+  "sourceScoreURL": null,
+  "sourceLicenseURL": null,
+  "sourceAudioType": null
+}
