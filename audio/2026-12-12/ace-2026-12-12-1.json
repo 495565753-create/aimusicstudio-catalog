@@ -1,0 +1,12 @@
+{
+  "title": "走向远方 · 12-12",
+  "model": "ACE-Step 1.5 / acestep-v15-turbo",
+  "generator": "本机音乐工坊",
+  "generatedAt": "2026-12-12T00:07:49Z",
+  "sha256": "b74ad1a824716749d78b037c15838ec0e7bc2d1d63581543ad7fcd898c0dac3f",
+  "taskType": "text2music",
+  "sourceComposition": null,
+  "sourceScoreURL": null,
+  "sourceLicenseURL": null,
+  "sourceAudioType": null
+}
