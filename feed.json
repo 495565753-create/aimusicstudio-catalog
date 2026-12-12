@@ -1,7 +1,31 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-12T00:15:30Z",
+  "generatedAt": "2026-12-12T00:17:20Z",
   "songs": [
+    {
+      "id": "ace-latin-20261212-la-01",
+      "title": "La Luz que No Hace Ruido",
+      "artist": "灵感音乐 · ACE-Step AI",
+      "audioURL": "https://raw.githubusercontent.com/495565753-create/aimusicstudio-catalog/main/audio/2026-12-12/ace-latin-20261212-la-01.mp3",
+      "backupAudioURL": "https://cdn.jsdelivr.net/gh/495565753-create/aimusicstudio-catalog@main/audio/2026-12-12/ace-latin-20261212-la-01.mp3",
+      "alternateAudioURLs": [
+        "https://gcore.jsdelivr.net/gh/495565753-create/aimusicstudio-catalog@main/audio/2026-12-12/ace-latin-20261212-la-01.mp3"
+      ],
+      "artworkURL": "https://raw.githubusercontent.com/495565753-create/aimusicstudio-catalog/main/artwork/songs/f31433ef81ff221999e0.jpg?v=db1bc98fb6",
+      "sourceURL": "https://github.com/495565753-create/aimusicstudio-catalog/blob/main/audio/2026-12-12/ace-latin-20261212-la-01.mp3",
+      "aiEvidenceURL": "https://github.com/495565753-create/aimusicstudio-catalog/blob/main/audio/2026-12-12/ace-latin-20261212-la-01.json",
+      "lyrics": "[Verse 1]\nNo hizo ruido cuando abrió la puerta,\nsolo puso dos naranjas sobre el mantel;\nyo llegaba con la pena descubierta,\ny ella habló del clima para hacerme bien.\n\n[Verse 2]\nHay cuidados que no piden escenario,\nni reclaman que los vayas a nombrar;\nson la taza que aparece en el horario,\nla llamada que no exige contestar.\n\n[Chorus]\nHay una luz que no hace ruido,\nque no deslumbra, pero sabe acompañar;\nva encendida cuando el ánimo está herido,\ny nos recuerda que se puede comenzar.\n\n[Verse 3]\nCon los años comprendí aquellas formas,\nvi sus gestos repetirse en mi manera;\nahora dejo alguna silla junto a la sombra,\npor si alguien necesita una espera.\n\n[Bridge]\nLo pequeño no es pequeño si sostiene,\nsi le presta a otra tristeza un poco de sol;\nuna bondad que no pregunta quién la debe\npuede abrir de par en par el corazón.\n\n[Chorus]\nHay una luz que no hace ruido,\nque no deslumbra, pero sabe acompañar;\nva encendida cuando el ánimo está herido,\ny nos recuerda que se puede comenzar.",
+      "rights": "原创西班牙语歌词 · 本机 ACE-Step AI 生成",
+      "popularity": "原创新歌",
+      "category": "拉丁",
+      "style": "拉丁灵魂爵士",
+      "vocalType": "男声",
+      "durationSeconds": 90.0,
+      "publishedAt": "2026-12-12T00:17:20Z",
+      "artworkCredit": "Dave Gonzalez Formerly Mr G Photoimaging · Wikimedia Commons · CC BY 3.0；灵感音乐剪裁及排版",
+      "artworkSourceURL": "https://commons.wikimedia.org/wiki/File:A_Colorful_Side_Street_View_Cartagena_Postcards_(168852045).jpeg",
+      "artworkLicenseURL": "https://creativecommons.org/licenses/by/3.0"
+    },
     {
       "id": "ace-latin-20261212-co-01",
       "title": "El Puente de las Voces",
@@ -17722,7 +17746,7 @@
     {
       "id": "album-latin-la-20261027",
       "title": "拉丁热浪",
-      "subtitle": "42 首 · 本机 AI 原创",
+      "subtitle": "43 首 · 本机 AI 原创",
       "kind": "album",
       "artworkIndex": 9,
       "songIDs": [
@@ -17767,7 +17791,8 @@
         "ace-latin-20261207-la-01",
         "ace-latin-20261209-la-01",
         "ace-latin-20261210-la-01",
-        "ace-latin-20261211-la-01"
+        "ace-latin-20261211-la-01",
+        "ace-latin-20261212-la-01"
       ],
       "artworkURL": "https://raw.githubusercontent.com/495565753-create/aimusicstudio-catalog/main/artwork/albums/b99c46088b421bf17077.jpg?v=48a504dd39",
       "artworkCredit": "Dave Gonzalez Formerly Mr G Photoimaging · Wikimedia Commons · CC BY 3.0；灵感音乐剪裁及排版",
@@ -19235,6 +19260,7 @@
       "kind": "playlist",
       "artworkIndex": 1,
       "songIDs": [
+        "ace-latin-20261212-la-01",
         "ace-latin-20261212-co-01",
         "ace-latin-20261212-mx-01",
         "ace-2026-12-12-2",
@@ -19273,8 +19299,7 @@
         "ace-latin-20261204-la-01",
         "ace-latin-20261204-co-01",
         "ace-2026-12-04-2",
-        "ace-2026-12-04-1",
-        "ace-latin-20261202-mx-01"
+        "ace-2026-12-04-1"
       ],
       "artworkURL": "https://raw.githubusercontent.com/495565753-create/aimusicstudio-catalog/main/artwork/albums/00c221117344146cde57.jpg?v=144744d4d4",
       "artworkCredit": "NASA Earth Observatory · Wikimedia Commons · Public domain；灵感音乐剪裁及排版",

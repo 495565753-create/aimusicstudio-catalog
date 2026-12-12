@@ -1,0 +1,12 @@
+{
+  "title": "La Luz que No Hace Ruido",
+  "model": "ACE-Step 1.5 / acestep-v15-turbo",
+  "generator": "本机音乐工坊",
+  "generatedAt": "2026-12-12T00:17:20Z",
+  "sha256": "b8acbde1232939d25a86d6258e0725b936f53bc47a5077398ec1aabac32b171a",
+  "taskType": "text2music",
+  "sourceComposition": null,
+  "sourceScoreURL": null,
+  "sourceLicenseURL": null,
+  "sourceAudioType": null
+}
