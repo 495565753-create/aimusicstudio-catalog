@@ -1,0 +1,12 @@
+{
+  "title": "Las Horas del Alfarero",
+  "model": "ACE-Step 1.5 / acestep-v15-turbo",
+  "generator": "本机音乐工坊",
+  "generatedAt": "2026-12-12T00:13:43Z",
+  "sha256": "0829f977a34a1cf08b74a4bcf7237f9ea0306ecff7fa6cebdb0d69691610b2ee",
+  "taskType": "text2music",
+  "sourceComposition": null,
+  "sourceScoreURL": null,
+  "sourceLicenseURL": null,
+  "sourceAudioType": null
+}
