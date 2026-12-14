@@ -1,0 +1,12 @@
+{
+  "title": "窗边的早晨 · 12-14",
+  "model": "ACE-Step 1.5 / acestep-v15-turbo",
+  "generator": "本机音乐工坊",
+  "generatedAt": "2026-12-14T01:44:20Z",
+  "sha256": "505c2845437a41d2def150e2adce64c9cd17f729d0249a6cd0f2b7e0c6982119",
+  "taskType": "text2music",
+  "sourceComposition": null,
+  "sourceScoreURL": null,
+  "sourceLicenseURL": null,
+  "sourceAudioType": null
+}
