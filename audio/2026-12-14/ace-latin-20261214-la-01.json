@@ -1,0 +1,12 @@
+{
+  "title": "La cara B del mar",
+  "model": "ACE-Step 1.5 / acestep-v15-turbo",
+  "generator": "本机音乐工坊",
+  "generatedAt": "2026-12-14T01:49:21Z",
+  "sha256": "7584b7b1f4f377767b077f3d31870909019682f9d05a3e30681a6549aac1237e",
+  "taskType": "text2music",
+  "sourceComposition": null,
+  "sourceScoreURL": null,
+  "sourceLicenseURL": null,
+  "sourceAudioType": null
+}
