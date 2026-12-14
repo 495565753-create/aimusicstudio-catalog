@@ -1,0 +1,12 @@
+{
+  "title": "Un dedo de más",
+  "model": "ACE-Step 1.5 / acestep-v15-turbo",
+  "generator": "本机音乐工坊",
+  "generatedAt": "2026-12-14T05:35:22Z",
+  "sha256": "f984ed36aa64561bed94e6ffc00370cb19f1cec27c406822ffe032dcc00429b2",
+  "taskType": "text2music",
+  "sourceComposition": null,
+  "sourceScoreURL": null,
+  "sourceLicenseURL": null,
+  "sourceAudioType": null
+}
