@@ -1,0 +1,12 @@
+{
+  "title": "La isla del acordeón",
+  "model": "ACE-Step 1.5 / acestep-v15-turbo",
+  "generator": "本机音乐工坊",
+  "generatedAt": "2026-12-14T01:47:44Z",
+  "sha256": "998edba39deab1cb946a3bcb162a181733651d325c853efa524580c58b187f35",
+  "taskType": "text2music",
+  "sourceComposition": null,
+  "sourceScoreURL": null,
+  "sourceLicenseURL": null,
+  "sourceAudioType": null
+}
